@@ -1,7 +1,7 @@
 # ESP8266 signal server for jmri
 <div style="text-align: right"> <sup>Dec 2024</sub><br> </div>
 This IOT server is build around an ESP8266 NodeMCU and a Serial In Parallel Out (SIPO) shift register to drive Green/Red bi-polar LEDs
-for a model train layout that is controlled by [jmri project](jmri.org).
+for a model train layout that is controlled by [jmri project](http://jmri.org).
 
 The idea is by using a number of shift registers a variable number of signal lights can be controlled.
 And with the use of bi-polar LEDs, the aspects green, yellow and red can be displayed prototypically with one head.
@@ -33,3 +33,4 @@ i.e. For turnout "Acton-main-A" to flash red would now take two commands:
 -t JMRI/signal/light/set/Acton-main-A-flashing -m ON
 ```
 
+![MQTT_HOserver01_schematic](https://github.com/user-attachments/assets/f6a8c5ff-8ee4-4c59-ad65-6b50c1fa9c9e)
