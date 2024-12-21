@@ -33,4 +33,5 @@ i.e. For turnout "Acton-main-A" to flash red would now take two commands:
 -t JMRI/signal/light/set/Acton-main-A-flashing -m ON
 ```
 Below is a schematic how the server can be used:
-![MQTT_JMRIsignalSrv_schematic](https://github.com/user-attachments/assets/2a982fce-3f56-468b-8918-6ddc68ac1ac7)
+
+![MQTT_JMRIsignalSrv_schematic](https://github.com/user-attachments/assets/59f1c6ef-1fb8-4e5d-b2e4-9b2fefc0c126)
